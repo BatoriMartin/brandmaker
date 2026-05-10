@@ -1,0 +1,116 @@
+body {
+    background-image: url(../pictures/hatter.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-size: larger;
+}
+
+#logo {
+    max-width: 10%;
+    border-radius: 100%;
+    margin-right: 1rem;
+    margin-left: 1rem;
+}
+
+nav {
+    background-color: rgba(255, 255, 255, 0.713);
+    width: 100%;
+    border-radius: 20px;
+    margin-top: 1rem;
+}
+
+h1 {
+    font-family: fantasy
+}
+
+.menupont {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    cursor: pointer;
+}
+
+h4:hover {
+    font-weight: bolder;
+}
+
+h2 {
+    font-size: 6vh;
+    margin-bottom: 2rem;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+header {
+    margin-top: 3rem;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: black;
+}
+
+button {
+    margin-top: 3rem;
+    margin-bottom: 8rem;
+    background-color: rgb(19, 176, 255);
+    color: white;
+    font-size: 5vh;
+    font-family: fantasy;
+    border-radius: 15px;
+    padding: 17px 27px;
+    border: none;
+    box-shadow: 0 20px 0 rgb(1, 151, 237);
+}
+
+button:active {
+    box-shadow: none;
+    transform: translateY(20px);
+}
+
+.szolgaltatasok{
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    width: 100%;
+    padding: rem;
+}
+
+.szolgaltatas {
+    background-color: rgb(255, 255, 255);
+    border-radius: 40px;
+    margin-bottom: 5rem;
+}
+
+h5 {
+    font-size: 4.3vh;
+    color: black;
+}
+
+.social-media {
+    max-width: 50px;
+    border-radius: 100%;
+    cursor: pointer;
+    margin: 1rem;
+}
+
+footer {
+    padding: 1rem;
+    text-align: center;
+    font-size: 3vh;
+}
+
+hr {
+    width: 80%;
+    margin: auto;
+    border-bottom: 2px solid black;
+    margin-bottom: 2rem;
+    color: black;
+}
